@@ -1,0 +1,51 @@
+/* ======================
+   PERFORMANCE TABLE
+====================== */
+
+.perf-table-container {
+  margin-top: 50px;
+}
+
+.perf-table-container h2 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.perf-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.perf-table th,
+.perf-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.perf-table th {
+  background: #f4f6f8;
+}
+
+.warn {
+  color: #b54708;
+  font-weight: 600;
+}
+
+.ps-link-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.ps-link-btn:hover {
+  background: #1e40af;
+}

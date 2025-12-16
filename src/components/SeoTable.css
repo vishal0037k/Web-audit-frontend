@@ -1,0 +1,46 @@
+/* ======================
+   SEO TABLE
+====================== */
+
+.seo-table-container {
+  margin-top: 30px;
+}
+
+.seo-table-container h2 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.seo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.seo-table th,
+.seo-table td {
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.seo-table th {
+  background: #f4f6f8;
+}
+
+.url-cell {
+  text-align: left;
+  max-width: 260px;
+  word-break: break-all;
+}
+
+.ok {
+  color: #1a7f37;
+  font-weight: 600;
+}
+
+.error {
+  color: #d1242f;
+  font-weight: 600;
+}

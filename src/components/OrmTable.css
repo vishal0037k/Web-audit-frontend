@@ -1,0 +1,60 @@
+.orm-table-container {
+  margin-top: 40px;
+}
+
+.orm-table-container h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.orm-info {
+  background: #f5f7fa;
+  border-left: 4px solid #6c757d;
+  padding: 12px 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.orm-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.orm-table th,
+.orm-table td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+
+.orm-table th {
+  background: #f1f3f5;
+  font-weight: 600;
+}
+
+.orm-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.url {
+  word-break: break-all;
+  max-width: 260px;
+}
+
+/* Status colors */
+.status-ok {
+  color: #198754;
+  font-weight: 600;
+}
+
+.status-warn {
+  color: #d97706;
+  font-weight: 600;
+}
+
+.status-error {
+  color: #dc3545;
+  font-weight: 600;
+}

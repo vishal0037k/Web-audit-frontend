@@ -1,0 +1,63 @@
+/* ======================
+   AUDIT FORM
+====================== */
+
+.input-group {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.input-group input {
+  flex: 1;
+  min-width: 260px;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+.input-group button {
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.input-group button:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.input-group button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.input-group button:disabled {
+  background: #9bbcff;
+  cursor: not-allowed;
+}
+
+/* ======================
+   ERROR MESSAGE
+====================== */
+
+.input-group .error {
+  width: 100%;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #d1242f;
+}
